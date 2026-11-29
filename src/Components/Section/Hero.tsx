@@ -333,11 +333,11 @@ const Hero = () => {
           animate="show"
         >
           <h1 className="text-5xl font-extrabold leading-[1.08] tracking-tight text-white sm:text-6xl lg:text-7xl">
-            <span className="block overflow-hidden pb-2">
+            {/* <span className="block overflow-hidden pb-2">
               <motion.span variants={reveal} className="block">
                 Masa Depan
               </motion.span>
-            </span>
+            </span> */}
 
             <span className="block overflow-hidden pb-2">
               <motion.span
